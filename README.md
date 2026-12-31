@@ -1,10 +1,10 @@
-<p align="center"><img src="logo.png" width="96" alt="Portal logo"></p>
+<p align="center"><img src="logo.png" width="96" alt="ZEROAI logo"></p>
 
-# Portal
+# Portal 2
 
 Private AI for companies, on their own computers.
 
-Portal is an AI assistant that runs on the employee's machine. Files and chats stay on it.
+Portal 2 is an AI assistant that runs on the employee's machine. Files and chats stay on it.
 
 - Reads Word, Excel, PowerPoint and PDF documents, answers questions about them and writes new ones
 - Carries out tasks with several steps
@@ -21,6 +21,6 @@ Portal is an AI assistant that runs on the employee's machine. Files and chats s
 
 ## About this repository
 
-This is Portal's public page on GitHub. It holds product information only. The source code is private.
+This is Portal 2's public page on GitHub. It holds product information only. The source code is private.
 
 © 2026 ZEROAI Establishment. All rights reserved. See [LICENSE](LICENSE).
